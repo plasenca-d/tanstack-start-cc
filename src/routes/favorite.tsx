@@ -5,6 +5,13 @@ import { useState } from "react";
 
 export const Route = createFileRoute("/favorite")({
   component: FavoritePage,
+  head: () => ({
+    meta: [
+      {
+        title: "About Us | Agent Skills",
+      },
+    ],
+  }),
 });
 
 function FavoritePage() {
